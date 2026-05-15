@@ -1,0 +1,8 @@
+test_id,file_name,file_size_kb,upload_time_s,total_time_s,download_time_s,blob_verified,timestamp,platform,network
+001,project-manifest.json,0.3,9.47,,,,2026-05-15T22:42:00Z,apple_m4_pro,shelbynet
+002,README.md,0.5,7.97,,,,2026-05-15T22:43:00Z,apple_m4_pro,shelbynet
+003,benchmark-dataset.csv,0.3,5.97,,,,2026-05-15T22:43:00Z,apple_m4_pro,shelbynet
+004,test-10kb.bin,10,8.14,8.56,,true,2026-05-15T22:47:00Z,apple_m4_pro,shelbynet
+005,test-100kb.bin,100,10.88,11.30,,true,2026-05-15T22:47:00Z,apple_m4_pro,shelbynet
+006,test-1mb.bin,1024,8.24,8.67,,true,2026-05-15T22:48:00Z,apple_m4_pro,shelbynet
+007,download-all,,,,,1.2,2026-05-15T22:46:00Z,apple_m4_pro,shelbynet

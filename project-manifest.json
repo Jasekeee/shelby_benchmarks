@@ -1,0 +1,10 @@
+{
+  "name": "shelby-performance-tracker",
+  "version": "0.1.0",
+  "author": "Jaseke",
+  "description": "Real-world performance benchmarks and dataset storage on Shelby Protocol",
+  "network": "shelbynet",
+  "created": "2026-05-15",
+  "stack": ["shelby-cli", "aptos", "node"],
+  "purpose": "Measuring upload/download latency, verifying blob integrity, and testing erasure coding reliability on Apple M4 Pro"
+}
